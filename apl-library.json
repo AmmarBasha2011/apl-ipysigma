@@ -1,20 +1,20 @@
 {
-  "name": "ipysigma",
-  "package": "ipysigma",
-  "version": "1.0.0",
-  "title": "مكتبة ipysigma — مكتبة ipysigma للغة APL للغة APL",
-  "description": "مكتبة ipysigma للغة APL. كلمات عربية للغة APL تلف حزمة ipysigma.",
-  "entry": "ipysigma_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ipysigma"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ipysigma"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ipysigma"
+ "name": "ipysigma",
+ "package": "ipysigma",
+ "version": "1.0.0",
+ "title": "مكتبة ipysigma للغة APL",
+ "description": "مكتبة ipysigma للغة APL. كلمات عربية للغة APL تلف حزمة ipysigma.",
+ "entry": "ipysigma_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ipysigma"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ipysigma"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ipysigma"
 }
